@@ -1,0 +1,252 @@
+.pageHero {
+  padding-top: 80px;
+  padding-bottom: 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.pageHero h1 {
+  max-width: 1100px;
+}
+.pageHero p {
+  max-width: 760px;
+}
+
+/* Gamepagina */
+.crumbs {
+  font-size: 15px;
+  font-weight: 500;
+  display: flex;
+  gap: 10px;
+}
+.gameHero {
+  padding-top: 48px;
+  padding-bottom: 88px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.gameTitle {
+  font-size: clamp(52px, 6.6vw, 96px);
+  line-height: 0.98;
+}
+.gameTagline {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(22px, 2.4vw, 32px);
+  line-height: 1.2;
+}
+.priceRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  font-weight: 700;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.stat {
+  background: var(--white);
+  border: var(--line);
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.statLabel {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--blue-text);
+}
+.statValue {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 1.15;
+}
+.statNote {
+  font-size: 14px;
+  color: #4a4a4a;
+}
+.priceBox {
+  border: var(--line);
+  border-radius: 20px;
+  box-shadow: 5px 5px 0 var(--ink);
+  padding: 20px 22px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.priceBox strong {
+  font-family: var(--font-display);
+  font-size: 24px;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+@media (max-width: 480px) {
+  .stats {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Kaartjes met nummer of vinkje */
+.tile {
+  border: var(--line);
+  border-radius: 22px;
+  box-shadow: 5px 5px 0 var(--ink);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.tileNum {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 44px;
+  line-height: 1;
+}
+.tileText {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 1.3;
+}
+.check {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--white);
+  border: 2px solid var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Testimonials */
+.proof {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  align-items: stretch;
+}
+.proof > * {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+.counter {
+  background: var(--yellow);
+  border: var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+}
+.counterNum {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(64px, 7vw, 88px);
+  line-height: 1;
+}
+.testimonial {
+  margin: 0;
+  background: var(--white);
+  border: var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+.testimonial blockquote {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(22px, 2.2vw, 28px);
+  line-height: 1.2;
+}
+
+/* Over */
+.aboutHero {
+  font-size: clamp(36px, 5.6vw, 80px);
+}
+.dark {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* Contact */
+.contactLinks a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 700;
+  min-height: 48px;
+}
+.iconBox {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  border: 2px solid var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+/* Juridisch */
+.legal {
+  margin: 0;
+  border-top: var(--line);
+}
+.legal div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding: 18px 0;
+  border-bottom: 2px solid var(--ink);
+}
+.legal dt {
+  flex: 1 1 240px;
+  font-weight: 700;
+}
+.legal dd {
+  flex: 2 1 320px;
+  margin: 0;
+}
+.credits {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.credits li {
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 15px;
+  background: var(--white);
+}
+.sketch {
+  border-color: var(--paper);
+  box-shadow: 8px 8px 0 var(--yellow);
+}

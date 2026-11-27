@@ -1,0 +1,129 @@
+/* Kaart */
+.card {
+  display: flex;
+  flex-direction: column;
+}
+.cardImg {
+  border-bottom: var(--line);
+}
+.cardBody {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+.cardTitle {
+  font-size: 28px;
+}
+.cardText {
+  font-size: 16px;
+  line-height: 1.55;
+  flex: 1;
+}
+.more {
+  font-weight: 700;
+  font-size: 16px;
+  padding: 8px 0;
+}
+
+/* Uitgelicht */
+.feature {
+  display: flex;
+  flex-wrap: wrap;
+  background: var(--yellow);
+  border: var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+.featureImg {
+  flex: 1 1 420px;
+  min-height: 380px;
+  border-right: var(--line);
+}
+.featureBody {
+  flex: 1 1 420px;
+  min-width: 0;
+  padding: clamp(28px, 4vw, 48px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+.featureTag {
+  align-self: flex-start;
+  background: var(--ink);
+  color: var(--yellow);
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  padding: 6px 14px;
+}
+
+/* Rij */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  box-shadow: var(--shadow-lg);
+  border-radius: var(--radius-lg);
+}
+.flip {
+  flex-direction: row-reverse;
+}
+.rowImg {
+  flex: 1 1 420px;
+  min-height: 360px;
+}
+.rowBody {
+  flex: 1 1 420px;
+  min-width: 0;
+  padding: clamp(28px, 4vw, 44px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+  border-left: var(--line);
+}
+.flip .rowBody {
+  border-left: 0;
+  border-right: var(--line);
+}
+.rowTitle {
+  font-size: clamp(36px, 4vw, 48px);
+  line-height: 1;
+}
+.statChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.statChips span {
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.rowActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  align-items: center;
+  padding-top: 6px;
+}
+
+@media (max-width: 880px) {
+  .featureImg,
+  .rowImg {
+    min-height: 260px;
+    border-right: 0;
+    border-bottom: var(--line);
+  }
+  .rowBody,
+  .flip .rowBody {
+    border: 0;
+  }
+}

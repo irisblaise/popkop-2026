@@ -1,0 +1,269 @@
+.hero {
+  padding-top: 72px;
+  padding-bottom: 96px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 56px;
+}
+.heroText {
+  flex: 1 1 520px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+.badge {
+  align-self: flex-start;
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: var(--white);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 8px 16px;
+}
+.badgeDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--blue);
+  border: 2px solid var(--ink);
+}
+.heroTitle {
+  font-size: clamp(46px, 6.6vw, 96px);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+.highlight {
+  display: inline-block;
+  white-space: nowrap;
+  background: var(--yellow);
+  border: var(--line);
+  border-radius: 18px;
+  box-shadow: 5px 5px 0 var(--ink);
+  padding: 0.02em 0.2em 0.1em;
+  margin: 0.08em 0;
+  line-height: 1;
+  transform: rotate(-2deg);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.audiences {
+  list-style: none;
+  margin: 0;
+  padding: 8px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 500;
+}
+.audiences li {
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 6px 14px;
+  background: var(--skin);
+}
+
+/* Hero-beeld */
+.heroArt {
+  flex: 1 1 440px;
+  min-width: 0;
+  max-width: 560px;
+  height: 560px;
+  position: relative;
+  margin: 0 auto;
+}
+.circle {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 440px;
+  height: 440px;
+  margin: -220px 0 0 -220px;
+  border-radius: 50%;
+  background: var(--blue);
+  border: var(--line);
+}
+.heroMascot {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  margin: -190px 0 0 -170px;
+}
+.polaroid {
+  position: absolute;
+  margin: 0;
+  width: 200px;
+  background: var(--white);
+  border: var(--line);
+  border-radius: 18px;
+  padding: 8px 8px 10px;
+  box-shadow: var(--shadow);
+}
+.polaroid > div {
+  border-radius: 10px;
+}
+.polaroid figcaption {
+  margin: 8px 4px 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 15px;
+}
+.polaroidLeft {
+  left: 0;
+  top: 18px;
+  transform: rotate(-7deg);
+}
+.polaroidRight {
+  right: 0;
+  bottom: 24px;
+  transform: rotate(6deg);
+}
+.sticker {
+  position: absolute;
+  right: 44px;
+  top: 62px;
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  background: var(--yellow);
+  border: var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 15px;
+  line-height: 1.15;
+  transform: rotate(12deg);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .polaroid {
+    transition: transform 0.25s ease;
+  }
+  .polaroid:hover {
+    transform: rotate(0) translateY(-6px);
+  }
+  .sticker {
+    animation: wiggle 5s ease-in-out infinite;
+  }
+}
+@keyframes wiggle {
+  0%, 80%, 100% { transform: rotate(12deg); }
+  85% { transform: rotate(6deg); }
+  90% { transform: rotate(16deg); }
+  95% { transform: rotate(10deg); }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding-top: 40px;
+    padding-bottom: 64px;
+    gap: 32px;
+  }
+  .heroArt {
+    height: 380px;
+    flex-basis: 100%;
+  }
+  .circle {
+    width: 300px;
+    height: 300px;
+    margin: -150px 0 0 -150px;
+  }
+  .heroMascot {
+    margin: -130px 0 0 -115px;
+  }
+  .heroMascot > div {
+    width: 230px !important;
+    height: 230px !important;
+  }
+  .polaroid {
+    width: 130px;
+    padding: 6px 6px 8px;
+  }
+  .polaroid figcaption {
+    font-size: 12px;
+  }
+  .sticker {
+    width: 84px;
+    height: 84px;
+    font-size: 12px;
+    right: 8px;
+    top: 30px;
+  }
+}
+
+.sectionHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.quoteCard {
+  background: var(--blue);
+  border: var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: clamp(32px, 6vw, 80px);
+}
+.quoteText {
+  font-size: clamp(28px, 3.8vw, 52px);
+  max-width: 1000px;
+}
+
+.duo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.tiltLeft {
+  transform: rotate(-2deg);
+}
+.tiltRight {
+  transform: rotate(2deg);
+  margin-top: 48px;
+}
+
+.arch {
+  flex: 0 1 340px !important;
+  display: flex;
+  justify-content: center;
+}
+.archImg {
+  background: var(--paper);
+  border: var(--line);
+  border-radius: 200px 200px 28px 28px;
+  box-shadow: var(--shadow-lg);
+  max-width: 300px;
+}
+.archImg img {
+  object-fit: contain !important;
+  object-position: bottom;
+  padding: 32px 24px 0;
+}
+.smallQuote {
+  font-size: 22px;
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  padding: 20px 24px;
+}
+.smallQuote figure {
+  gap: 10px;
+}
+.smallQuote figcaption {
+  font-size: 16px;
+  font-weight: 500;
+}

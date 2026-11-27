@@ -1,0 +1,45 @@
+.wrap {
+  flex: none;
+  max-width: 100%;
+}
+.head {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-origin: 50% 88%;
+}
+.head img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.wink {
+  opacity: 0;
+}
+.head:hover .wink {
+  opacity: 1;
+}
+.head:hover .open {
+  opacity: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .curl {
+    transform-origin: 43.5% 13.4%;
+    animation: curl 3.4s ease-in-out infinite;
+  }
+  .head:hover {
+    animation: nod 0.8s ease-in-out;
+  }
+}
+@keyframes curl {
+  0%, 100% { transform: rotate(-8deg); }
+  50% { transform: rotate(8deg); }
+}
+@keyframes nod {
+  0% { transform: rotate(0); }
+  25% { transform: rotate(-5deg) translateY(6px); }
+  55% { transform: rotate(3deg) translateY(-2px); }
+  100% { transform: rotate(0); }
+}

@@ -1,0 +1,10 @@
+.photo {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+.framed {
+  border: var(--line);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+}
