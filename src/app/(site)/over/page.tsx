@@ -46,11 +46,6 @@ export default function OverPage() {
           <ul className={styles.checkList}>
             {VISION.map((text) => (
               <li key={text}>
-                <span aria-hidden="true" className={styles.checkDot}>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M5 12l5 5L20 7" />
-                  </svg>
-                </span>
                 {text}
               </li>
             ))}
