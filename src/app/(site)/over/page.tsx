@@ -32,46 +32,52 @@ export default function OverPage() {
         </div>
       </section>
 
-      <section className="wrap stack" style={{ gap: 32, paddingBottom: 72 }}>
-        <div className="stack" style={{ maxWidth: 820 }}>
-          <p className="eyebrow">Onze visie</p>
-          <h2 className="h-lg">Even weer kind zijn.</h2>
-          <p className="lead">
-            In een wereld die vaak serieus en volwassen is, kan spelen een krachtige tegenhanger bieden. Spelen betekent even vrijheid ervaren, je laten meeslepen door het moment en simpelweg plezier maken. Daarom ontwerpt POPKOP grote &amp; fysieke live action games die:
-          </p>
-        </div>
-        <ul className={styles.checkList}>
-          {VISION.map((text) => (
-            <li key={text}>
-              <span aria-hidden="true" className={styles.checkDot}>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M5 12l5 5L20 7" />
-                </svg>
-              </span>
-              {text}
-            </li>
-          ))}
-        </ul>
-      </section>
+      <div className="band" style={{ background: "var(--blue)" }}>
+        <section className="wrap stack" style={{ gap: 32, paddingTop: 96, paddingBottom: 72 }}>
+          <div className="stack" style={{ maxWidth: 820 }}>
+            <p className="eyebrow" style={{ color: "var(--ink)" }}>
+              Onze visie
+            </p>
+            <h2 className="h-lg">Even weer kind zijn.</h2>
+            <p className="lead">
+              In een wereld die vaak serieus en volwassen is, kan spelen een krachtige tegenhanger bieden. Spelen betekent even vrijheid ervaren, je laten meeslepen door het moment en simpelweg plezier maken. Daarom ontwerpt POPKOP grote &amp; fysieke live action games die:
+            </p>
+          </div>
+          <ul className={styles.checkList}>
+            {VISION.map((text) => (
+              <li key={text}>
+                <span aria-hidden="true" className={styles.checkDot}>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M5 12l5 5L20 7" />
+                  </svg>
+                </span>
+                {text}
+              </li>
+            ))}
+          </ul>
+        </section>
 
-      <section className="wrap split" style={{ paddingTop: 32, paddingBottom: 104 }}>
-        <div style={{ maxWidth: 520 }}>
-          <Photo img={{ src: "/images/over/blokken.jpg", alt: "Iemand ligt ontspannen tussen de Battle Blocks" }} ratio="1 / 1" />
-        </div>
-        <div className="stack">
-          <p className="eyebrow">Onze missie</p>
-          <h2 className="h-lg">Samen lachen, samen spelen.</h2>
-          <p className="lead">
-            Met POPKOP willen we evenementen, festivals en bedrijfsuitjes een extra dimensie geven. Onze spellen draaien niet om winnen of verliezen, maar om de ervaring: samen herinneringen maken.
-          </p>
-          <p className="lead">We willen een sfeer creëren die je herinnert aan de zorgeloze zomers van je kindertijd, waar plezier en energie voorop staan.</p>
-        </div>
-      </section>
+        <section className="wrap split" style={{ paddingTop: 32, paddingBottom: 104 }}>
+          <div style={{ maxWidth: 520 }}>
+            <Photo img={{ src: "/images/over/blokken.jpg", alt: "Iemand ligt ontspannen tussen de Battle Blocks" }} ratio="1 / 1" />
+          </div>
+          <div className="stack">
+            <p className="eyebrow" style={{ color: "var(--ink)" }}>
+              Onze missie
+            </p>
+            <h2 className="h-lg">Samen lachen, samen spelen.</h2>
+            <p className="lead">
+              Met POPKOP willen we evenementen, festivals en bedrijfsuitjes een extra dimensie geven. Onze spellen draaien niet om winnen of verliezen, maar om de ervaring: samen herinneringen maken.
+            </p>
+            <p className="lead">We willen een sfeer creëren die je herinnert aan de zorgeloze zomers van je kindertijd, waar plezier en energie voorop staan.</p>
+          </div>
+        </section>
+      </div>
 
-      <section className={`band ${styles.dark}`}>
+      <section>
         <div className="wrap section split">
           <div className="stack">
-            <p className="eyebrow" style={{ color: "var(--yellow)" }}>
+            <p className="eyebrow">
               Waarom POPKOP anders is
             </p>
             <h2 className="h-lg">Geen schermen. Geen knoppen. Puur spelen.</h2>
@@ -81,7 +87,7 @@ export default function OverPage() {
             <p className="lead">We kiezen heel bewust voor spellen zonder digitale elementen: puur bewegen, verbeelden en ervaren. Dat maakt onze spellen niet alleen leuk om te doen, maar ook leuk om te zien.</p>
           </div>
           <div style={{ transform: "rotate(-1.5deg)" }}>
-            <Photo img={{ src: "/images/over/schets.jpg", alt: "Schetsen van levensgrote spelblokken" }} ratio="3 / 2" className={styles.sketch} />
+            <Photo img={{ src: "/images/over/schets.jpg", alt: "Schetsen van levensgrote spelblokken" }} ratio="3 / 2" />
           </div>
         </div>
       </section>
