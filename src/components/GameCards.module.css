@@ -94,18 +94,6 @@
   font-size: clamp(36px, 4vw, 48px);
   line-height: 1;
 }
-.statChips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.statChips span {
-  border: 2px solid var(--ink);
-  border-radius: 999px;
-  padding: 5px 12px;
-  font-size: 14px;
-  font-weight: 500;
-}
 .rowActions {
   display: flex;
   flex-wrap: wrap;

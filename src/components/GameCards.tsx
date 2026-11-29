@@ -41,7 +41,6 @@ export function GameFeature({ game }: { game: Game }) {
 
 /** Rij op het games-overzicht, beeld en tekst om en om. */
 export function GameRow({ game, flip }: { game: Game; flip?: boolean }) {
-  const chips = [game.stats[0], game.stats[2]].filter(Boolean);
   return (
     <article className={`card clickable ${styles.row} ${flip ? styles.flip : ""}`}>
       <Photo img={game.cover} ratio="auto" framed={false} className={styles.rowImg} sizes="(max-width: 800px) 100vw, 50vw" />
@@ -49,13 +48,6 @@ export function GameRow({ game, flip }: { game: Game; flip?: boolean }) {
         <span className={chipClass(game.accent)}>{game.tags}</span>
         <h2 className={styles.rowTitle}>{game.name}</h2>
         <p>{game.summary}</p>
-        <div className={styles.statChips}>
-          {chips.map((s) => (
-            <span key={s.label}>
-              {s.label}: {s.value}
-            </span>
-          ))}
-        </div>
         <div className={styles.rowActions}>
           <Link href={`/games/${game.slug}`} className="btn btn--yellow btn--sm stretched">
             Meer informatie
