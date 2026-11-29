@@ -7,9 +7,7 @@ export function CtaBand() {
     <section className="wrap" style={{ paddingTop: 40, paddingBottom: 104 }}>
       <div className={styles.band}>
         <div className={styles.left}>
-          <div className={styles.mascot}>
-            <Mascot size={120} />
-          </div>
+          <Mascot size={120} />
           <div className="stack" style={{ gap: 10 }}>
             <h2 className="h-md">Zin om te spelen?</h2>
             <p className="lead">Vertel ons over je evenement en we sturen je een voorstel op maat.</p>

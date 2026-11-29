@@ -104,7 +104,7 @@ export default async function HomePage() {
           </Link>
         </div>
         <div className={styles.duo}>
-          <Photo img={{ src: "/images/over/prototype.jpg", alt: "Witte prototypehand met schuifblokjes" }} ratio="3 / 4" className={styles.tiltLeft} />
+          <Photo img={{ src: "/images/over/prototype.jpg", alt: "Witte prototypehand met schuifblokjes" }} ratio="3 / 4" />
           <Photo img={{ src: "/images/over/speelgoed.jpg", alt: "Kleurrijk speelgoed netjes gerangschikt" }} ratio="3 / 4" className={styles.tiltRight} />
         </div>
       </section>
