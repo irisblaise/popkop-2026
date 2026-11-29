@@ -254,10 +254,13 @@
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 24px 40px;
 }
+.checkList svg {
+  flex: none;
+}
 .checkList li {
   display: flex;
-  gap: 14px;
-  align-items: flex-start;
+  gap: 16px;
+  align-items: center;
   border-top: var(--line);
   padding-top: 18px;
   font-family: var(--font-display);

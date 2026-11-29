@@ -15,6 +15,12 @@ const VISION = [
   "bovenal zorgen voor lachende gezichten en onvergetelijke momenten",
 ];
 
+const BLOCKS = [
+  <svg aria-hidden="true" width="38" height="38" viewBox="0 0 38 38" fill="var(--yellow)" stroke="var(--ink)" strokeWidth="2.5" strokeLinejoin="round"><rect x="2" y="2" width="11" height="11" rx="1.5" /><rect x="2" y="13" width="11" height="11" rx="1.5" /><rect x="2" y="24" width="11" height="11" rx="1.5" /><rect x="13" y="24" width="11" height="11" rx="1.5" /></svg>,
+  <svg aria-hidden="true" width="38" height="38" viewBox="0 0 38 38" fill="var(--yellow)" stroke="var(--ink)" strokeWidth="2.5" strokeLinejoin="round"><rect x="2" y="2" width="11" height="11" rx="1.5" /><rect x="13" y="2" width="11" height="11" rx="1.5" /><rect x="24" y="2" width="11" height="11" rx="1.5" /><rect x="13" y="13" width="11" height="11" rx="1.5" /></svg>,
+  <svg aria-hidden="true" width="38" height="38" viewBox="0 0 38 38" fill="var(--yellow)" stroke="var(--ink)" strokeWidth="2.5" strokeLinejoin="round"><rect x="13" y="2" width="11" height="11" rx="1.5" /><rect x="24" y="2" width="11" height="11" rx="1.5" /><rect x="2" y="13" width="11" height="11" rx="1.5" /><rect x="13" y="13" width="11" height="11" rx="1.5" /></svg>,
+];
+
 export default function OverPage() {
   return (
     <>
@@ -44,8 +50,9 @@ export default function OverPage() {
             </p>
           </div>
           <ul className={styles.checkList}>
-            {VISION.map((text) => (
+            {VISION.map((text, i) => (
               <li key={text}>
+                {BLOCKS[i % BLOCKS.length]}
                 {text}
               </li>
             ))}
