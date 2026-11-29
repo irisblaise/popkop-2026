@@ -16,6 +16,15 @@
 .logo {
   display: flex;
 }
+.logoImg {
+  height: 76px;
+  width: auto;
+}
+@media (max-width: 640px) {
+  .logoImg {
+    height: 60px;
+  }
+}
 .menu {
   display: flex;
   flex-wrap: wrap;
