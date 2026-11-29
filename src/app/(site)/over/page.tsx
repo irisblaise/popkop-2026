@@ -86,7 +86,7 @@ export default function OverPage() {
             </p>
             <p className="lead">We kiezen heel bewust voor spellen zonder digitale elementen: puur bewegen, verbeelden en ervaren. Dat maakt onze spellen niet alleen leuk om te doen, maar ook leuk om te zien.</p>
           </div>
-          <div style={{ transform: "rotate(-1.5deg)" }}>
+          <div>
             <Photo img={{ src: "/images/over/schets.jpg", alt: "Schetsen van levensgrote spelblokken" }} ratio="3 / 2" />
           </div>
         </div>
