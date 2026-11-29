@@ -99,10 +99,12 @@
 .polaroidLeft {
   left: 0;
   top: 18px;
+  transform: rotate(-3deg);
 }
 .polaroidRight {
   right: 0;
   bottom: 24px;
+  transform: rotate(3deg);
 }
 .sticker {
   position: absolute;
@@ -125,10 +127,10 @@
 }
 @media (prefers-reduced-motion: no-preference) {
   .polaroid {
-    transition: transform 0.25s ease;
+    transition: translate 0.25s ease;
   }
   .polaroid:hover {
-    transform: translateY(-6px);
+    translate: 0 -6px;
   }
   .sticker {
     animation: wiggle 5s ease-in-out infinite;
