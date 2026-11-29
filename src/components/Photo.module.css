@@ -5,6 +5,6 @@
 }
 .framed {
   border: var(--line);
-  border-radius: 22px;
+  border-radius: 10px;
   box-shadow: var(--shadow);
 }

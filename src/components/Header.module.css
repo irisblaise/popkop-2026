@@ -41,7 +41,7 @@
   align-items: center;
   justify-content: center;
   border: var(--line);
-  border-radius: 14px;
+  border-radius: 8px;
   background: var(--white);
   box-shadow: var(--shadow-sm);
   color: var(--ink);

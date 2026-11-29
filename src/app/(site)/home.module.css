@@ -44,7 +44,7 @@
   white-space: nowrap;
   background: var(--yellow);
   border: var(--line);
-  border-radius: 18px;
+  border-radius: 8px;
   box-shadow: 5px 5px 0 var(--ink);
   padding: 0.02em 0.2em 0.1em;
   margin: 0.08em 0;
@@ -105,12 +105,12 @@
   width: 200px;
   background: var(--white);
   border: var(--line);
-  border-radius: 18px;
+  border-radius: 8px;
   padding: 8px 8px 10px;
   box-shadow: var(--shadow);
 }
 .polaroid > div {
-  border-radius: 10px;
+  border-radius: 6px;
 }
 .polaroid figcaption {
   margin: 8px 4px 0;
@@ -244,7 +244,7 @@
 .archImg {
   background: var(--paper);
   border: var(--line);
-  border-radius: 200px 200px 28px 28px;
+  border-radius: 200px 200px 12px 12px;
   box-shadow: var(--shadow-lg);
   max-width: 300px;
 }
@@ -257,7 +257,7 @@
   font-size: 22px;
   background: var(--paper);
   border: 2px solid var(--ink);
-  border-radius: 18px;
+  border-radius: 8px;
   padding: 20px 24px;
 }
 .smallQuote figure {

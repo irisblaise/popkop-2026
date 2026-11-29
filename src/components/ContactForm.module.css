@@ -36,7 +36,7 @@
   font-size: 17px;
   padding: 14px 16px;
   border: 2px solid var(--ink);
-  border-radius: 14px;
+  border-radius: 8px;
   background: var(--paper);
   min-height: 48px;
   width: 100%;
@@ -105,7 +105,7 @@
 .notice {
   background: var(--skin);
   border: 2px solid var(--ink);
-  border-radius: 14px;
+  border-radius: 8px;
   padding: 12px 16px;
   font-weight: 500;
 }

@@ -51,7 +51,7 @@
 .stat {
   background: var(--white);
   border: var(--line);
-  border-radius: 20px;
+  border-radius: 10px;
   padding: 20px;
   display: flex;
   flex-direction: column;
@@ -76,7 +76,7 @@
 }
 .priceBox {
   border: var(--line);
-  border-radius: 20px;
+  border-radius: 10px;
   box-shadow: 5px 5px 0 var(--ink);
   padding: 20px 22px;
   display: flex;
@@ -103,7 +103,7 @@
 /* Kaartjes met nummer of vinkje */
 .tile {
   border: var(--line);
-  border-radius: 22px;
+  border-radius: 10px;
   box-shadow: 5px 5px 0 var(--ink);
   padding: 28px;
   display: flex;
@@ -125,7 +125,7 @@
 .check {
   width: 44px;
   height: 44px;
-  border-radius: 12px;
+  border-radius: 6px;
   background: var(--white);
   border: 2px solid var(--ink);
   display: flex;
@@ -203,7 +203,7 @@
 .iconBox {
   width: 48px;
   height: 48px;
-  border-radius: 14px;
+  border-radius: 8px;
   border: 2px solid var(--ink);
   display: flex;
   align-items: center;
@@ -248,5 +248,5 @@
 }
 .sketch {
   border-color: var(--paper);
-  box-shadow: 8px 8px 0 var(--yellow);
+  box-shadow: 6px 6px 0 var(--yellow);
 }
