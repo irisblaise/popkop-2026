@@ -13,7 +13,7 @@ export function CtaBand() {
             <p className="lead">Vertel ons over je evenement en we sturen je een voorstel op maat.</p>
           </div>
         </div>
-        <Link href="/contact" className="btn btn--dark">
+        <Link href="/contact" className="btn btn--dark" style={{ alignSelf: "center" }}>
           Boek nu
         </Link>
       </div>

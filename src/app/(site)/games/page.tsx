@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaBand } from "@/components/CtaBand";
 import { GameRow } from "@/components/GameCards";
+import { Mascot } from "@/components/Mascot";
 import { Photo } from "@/components/Photo";
 import { getGames, getSettings, getTestimonials } from "@/content";
+import type { Testimonial } from "@/content/types";
 import styles from "../pages.module.css";
 import rowStyles from "@/components/GameCards.module.css";
 
@@ -48,19 +50,14 @@ export default async function GamesPage() {
 
       <section className="band" style={{ background: "var(--blue)", marginTop: 96 }}>
         <div className={`wrap section ${styles.proof}`}>
-          <div className={`${styles.counter}`}>
-            <span style={{ fontWeight: 700 }}>Meer dan</span>
-            <span className={styles.counterNum}>{settings.playersCount}</span>
-            <span style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 24 }}>spelers!</span>
+          <p className={styles.proofTitle}>
+            Meer dan <span className={styles.proofNumber}>{settings.playersCount}</span> spelers!
+          </p>
+          <div className={styles.bubbles}>
+            {testimonials[0] && <Bubble t={testimonials[0]} side="left" />}
+            <Mascot size={240} label="De POPKOP-poppenkop" />
+            {testimonials[1] && <Bubble t={testimonials[1]} side="right" />}
           </div>
-          {testimonials.map((t) => (
-            <figure key={t.name + t.quote} className={`${styles.testimonial}`}>
-              <blockquote>“{t.quote}”</blockquote>
-              <figcaption>
-                <strong>{t.name}</strong> — {t.organisation}
-              </figcaption>
-            </figure>
-          ))}
         </div>
       </section>
 
@@ -68,5 +65,16 @@ export default async function GamesPage() {
         <CtaBand />
       </div>
     </>
+  );
+}
+
+function Bubble({ t, side }: { t: Testimonial; side: "left" | "right" }) {
+  return (
+    <figure className={`${styles.bubble} ${side === "left" ? styles.bubbleLeft : styles.bubbleRight}`}>
+      <blockquote>“{t.quote}”</blockquote>
+      <figcaption>
+        <strong>{t.name}</strong> — {t.organisation}
+      </figcaption>
+    </figure>
   );
 }

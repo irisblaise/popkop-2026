@@ -129,47 +129,99 @@
 /* Testimonials */
 .proof {
   display: flex;
-  flex-wrap: wrap;
-  gap: 28px;
-  align-items: stretch;
-}
-.proof > * {
-  flex: 1 1 300px;
-  min-width: 0;
-}
-.counter {
-  background: var(--yellow);
-  border: var(--line);
-  border-radius: var(--radius-lg);
-  padding: 36px;
-  display: flex;
   flex-direction: column;
-  justify-content: center;
-  gap: 4px;
+  align-items: center;
+  gap: 40px;
 }
-.counterNum {
+.proofTitle {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: clamp(64px, 7vw, 88px);
-  line-height: 1;
+  letter-spacing: -0.02em;
+  font-size: clamp(36px, 5vw, 72px);
+  line-height: 1.1;
+  text-align: center;
 }
-.testimonial {
+.proofNumber {
+  display: inline-block;
+  background: var(--yellow);
+  border: var(--line);
+  border-radius: 12px;
+  padding: 0 0.18em 0.06em;
+  line-height: 1.05;
+}
+.bubbles {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  width: 100%;
+}
+.bubble {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
   margin: 0;
   background: var(--white);
   border: var(--line);
-  border-radius: var(--radius-lg);
-  padding: 36px;
+  border-radius: 64px;
+  padding: 36px 44px;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 24px;
+  gap: 12px;
 }
-.testimonial blockquote {
+.bubble blockquote {
   margin: 0;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(22px, 2.2vw, 28px);
-  line-height: 1.2;
+  font-size: clamp(20px, 2vw, 25px);
+  line-height: 1.25;
+}
+.bubble figcaption {
+  font-size: 16px;
+}
+.bubble::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 30px;
+  height: 30px;
+  margin-top: -15px;
+  background: var(--white);
+  border-right: var(--line);
+  border-top: var(--line);
+}
+.bubbleLeft::after {
+  right: -17px;
+  transform: rotate(45deg);
+}
+.bubbleRight::after {
+  left: -17px;
+  transform: rotate(-135deg);
+}
+@media (max-width: 900px) {
+  .bubbles {
+    flex-direction: column;
+  }
+  .bubbles > :nth-child(2) {
+    order: -1;
+    width: 160px !important;
+    height: 160px !important;
+  }
+  .bubble {
+    width: 100%;
+    border-radius: 40px;
+    padding: 28px 30px;
+  }
+  .bubble::after {
+    top: -17px;
+    left: 50%;
+    right: auto;
+    margin: 0 0 0 -15px;
+    transform: rotate(-45deg);
+  }
+  .bubbleRight::after {
+    display: none;
+  }
 }
 
 /* Over */
