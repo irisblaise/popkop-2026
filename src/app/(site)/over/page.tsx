@@ -1,9 +1,6 @@
 import type { Metadata } from "next";
 import { CtaBand } from "@/components/CtaBand";
-import { Mascot } from "@/components/Mascot";
 import { Photo } from "@/components/Photo";
-import { QuoteText } from "@/components/QuoteText";
-import { getSettings } from "@/content";
 import home from "../home.module.css";
 import styles from "../pages.module.css";
 
@@ -19,21 +16,9 @@ const VISION = [
 ];
 const COLORS = ["var(--yellow)", "var(--blue)", "var(--skin)"];
 
-export default async function OverPage() {
-  const settings = await getSettings();
+export default function OverPage() {
   return (
     <>
-      <section className="band" style={{ background: "var(--blue)", borderTop: 0 }}>
-        <div className="wrap section" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 48 }}>
-          <div style={{ flex: "2 1 520px", minWidth: 0 }}>
-            <QuoteText quote={settings.quotes.about} className={styles.aboutHero} />
-          </div>
-          <div style={{ flex: "0 1 280px", display: "flex", justifyContent: "center", transform: "rotate(8deg)" }}>
-            <Mascot size={260} />
-          </div>
-        </div>
-      </section>
-
       <section className="wrap section split">
         <div className={home.arch}>
           <Photo img={{ src: "/images/over/roderick.png", alt: "Roderick van Dijken in een harig kostuum" }} ratio="1 / 1.9" framed={false} sizes="300px" className={home.archImg} />
