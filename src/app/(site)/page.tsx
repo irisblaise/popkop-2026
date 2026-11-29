@@ -129,7 +129,8 @@ export default async function HomePage() {
             </p>
             <p className="lead">Het doel: simpele, toegankelijke games die je tóch uitdagen. Een pauze van het serieuze volwassen leven.</p>
             <p className={styles.smallQuote}>
-              “{settings.quotes.child.text}” <span className={styles.smallQuoteAuthor}>— {settings.quotes.child.author}</span>
+              “{settings.quotes.child.text}”
+              <span className={styles.smallQuoteAuthor}>— {settings.quotes.child.author} —</span>
             </p>
             <Link href="/over" className="btn">
               Meer over ons
