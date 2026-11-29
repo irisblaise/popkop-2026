@@ -19,10 +19,6 @@ export default async function HomePage() {
       {/* HERO */}
       <section className={`wrap ${styles.hero}`}>
         <div className={styles.heroText}>
-          <p className={styles.badge}>
-            <span aria-hidden="true" className={styles.badgeDot} />
-            Life Size Action Games
-          </p>
           <h1 className={styles.heroTitle}>
             Spelen op <span className={styles.highlight}>ware grootte</span> voor jouw evenement.
           </h1>

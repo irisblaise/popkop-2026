@@ -13,27 +13,6 @@
   flex-direction: column;
   gap: 28px;
 }
-.badge {
-  align-self: flex-start;
-  display: inline-flex;
-  gap: 10px;
-  align-items: center;
-  font-weight: 700;
-  font-size: 15px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  background: var(--white);
-  border: 2px solid var(--ink);
-  border-radius: 999px;
-  padding: 8px 16px;
-}
-.badgeDot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: var(--blue);
-  border: 2px solid var(--ink);
-}
 .heroTitle {
   font-size: clamp(46px, 6.6vw, 96px);
   line-height: 1.08;
