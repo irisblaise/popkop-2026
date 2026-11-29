@@ -36,6 +36,23 @@ export default function CustomGamesPage() {
         <Photo img={{ src: "/images/over/studio.jpg", alt: "Ontwerper werkt aan een spelprototype in de studio" }} ratio="4 / 3" priority />
       </section>
 
+      <section className="wrap stack" style={{ gap: 36, paddingTop: 24, paddingBottom: 96 }}>
+        <h2 className="h-lg">Waarom een Custom Game?</h2>
+        <div className="grid-auto" style={{ gap: 24 }}>
+          {WHY.map((text, i) => (
+            <div key={text} className={`${styles.tile}`} style={{ background: COLORS[i] }}>
+              <span aria-hidden="true" className={styles.tileNum}>
+                0{i + 1}
+              </span>
+              <span className={styles.tileText}>{text}</span>
+            </div>
+          ))}
+        </div>
+        <p className="lead" style={{ maxWidth: 780 }}>
+          Heb jij een idee of wil je je merk in de spotlight zetten met een branded game? Neem contact op en laat POPKOP jouw Custom Game ontwikkelen!
+        </p>
+      </section>
+
       <section className="band" style={{ background: "var(--skin)" }}>
         <div className="wrap section split">
           <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 20 }}>
@@ -61,24 +78,10 @@ export default function CustomGamesPage() {
         </div>
       </section>
 
-      <section className="wrap section stack" style={{ gap: 36 }}>
-        <h2 className="h-lg">Waarom een Custom Game?</h2>
-        <div className="grid-auto" style={{ gap: 24 }}>
-          {WHY.map((text, i) => (
-            <div key={text} className={`${styles.tile}`} style={{ background: COLORS[i] }}>
-              <span aria-hidden="true" className={styles.tileNum}>
-                0{i + 1}
-              </span>
-              <span className={styles.tileText}>{text}</span>
-            </div>
-          ))}
-        </div>
-        <p className="lead" style={{ maxWidth: 780 }}>
-          Heb jij een idee of wil je je merk in de spotlight zetten met een branded game? Neem contact op en laat POPKOP jouw Custom Game ontwikkelen!
-        </p>
-      </section>
 
-      <CtaBand />
+      <div style={{ paddingTop: 56 }}>
+        <CtaBand />
+      </div>
     </>
   );
 }
