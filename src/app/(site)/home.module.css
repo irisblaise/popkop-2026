@@ -181,14 +181,6 @@
   }
 }
 
-.sectionHead {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 24px;
-}
-
 .quoteCard {
   max-width: 860px;
   margin: 0 auto;

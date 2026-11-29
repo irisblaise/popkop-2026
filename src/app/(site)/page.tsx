@@ -69,12 +69,10 @@ export default async function HomePage() {
 
       {/* GAMES */}
       <section id="games" className="wrap section stack" style={{ gap: 48 }}>
-        <div className={styles.sectionHead}>
-          <div className="stack" style={{ gap: 14, maxWidth: 680 }}>
+        <div className="stack" style={{ gap: 16, maxWidth: 820 }}>
             <p className="eyebrow">Onze games</p>
             <h2 className="h-lg">Kies je spel. Of combineer ze allemaal.</h2>
-          </div>
-          <p style={{ maxWidth: 400 }}>Meerdere games zijn te combineren tot één aanbod op maat van jouw evenement.</p>
+          <p style={{ maxWidth: 560 }}>Meerdere games zijn te combineren tot één aanbod op maat van jouw evenement.</p>
         </div>
         {featured && <GameFeature game={featured} />}
         <div className="grid-auto">
