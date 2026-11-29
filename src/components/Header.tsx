@@ -23,7 +23,11 @@ export function Header() {
     <header className={styles.header}>
       <nav aria-label="Hoofdmenu" className={`wrap ${styles.nav}`}>
         <Link href="/" className={styles.logo} aria-label="POPKOP, naar home">
-          <Image src="/images/brand/logo.png" alt="POPKOP logo" width={101} height={76} className={styles.logoImg} priority />
+          <Image src="/images/brand/mascot.png" alt="" width={68} height={68} className={styles.logoImg} priority />
+          <span className={styles.wordmark}>
+            <span className={styles.pop}>POP</span>
+            <span className={styles.kop}>KOP</span>
+          </span>
         </Link>
 
         <button
