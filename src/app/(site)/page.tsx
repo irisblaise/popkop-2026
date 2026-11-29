@@ -128,9 +128,9 @@ export default async function HomePage() {
               POPKOP is opgericht door Roderick van Dijken. Tijdens zijn studie productontwerp aan ArtEZ raakte hij gefascineerd door hoe design en spel mensen kunnen verrassen, activeren en samenbrengen.
             </p>
             <p className="lead">Het doel: simpele, toegankelijke games die je tóch uitdagen. Een pauze van het serieuze volwassen leven.</p>
-            <div className={styles.smallQuote}>
-              <QuoteText quote={settings.quotes.child} />
-            </div>
+            <p className={styles.smallQuote}>
+              “{settings.quotes.child.text}” <span className={styles.smallQuoteAuthor}>— {settings.quotes.child.author}</span>
+            </p>
             <Link href="/over" className="btn">
               Meer over ons
             </Link>
