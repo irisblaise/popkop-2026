@@ -37,7 +37,7 @@ export default async function GamesPage() {
           <Photo img={{ src: "/images/over/prototype.jpg", alt: "Prototype van een nieuwe game" }} ratio="auto" framed={false} className={rowStyles.rowImg} sizes="(max-width: 800px) 100vw, 40vw" />
           <div className={rowStyles.rowBody} style={{ borderLeft: 0 }}>
             <span className="chip">Custom &amp; nieuw</span>
-            <h2 className={rowStyles.rowTitle}>Iets eigens?</h2>
+            <h2 className={rowStyles.rowTitle}>Custom Game?</h2>
             <p>POPKOP is constant bezig met het maken, ontwerpen en testen van nieuwe games en prototypes. Interesse in een custom game met branding en/of logo?</p>
             <Link href="/custom-games" className="btn stretched">
               Bekijk custom games
