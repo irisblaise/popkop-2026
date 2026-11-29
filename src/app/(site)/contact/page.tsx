@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { ContactForm } from "@/components/ContactForm";
-import { Photo } from "@/components/Photo";
 import { getGames, getSettings } from "@/content";
 import styles from "../pages.module.css";
 
@@ -40,7 +39,6 @@ export default async function ContactPage() {
             Volg ons: {settings.instagram}
           </a>
         </div>
-        <Photo img={{ src: "/images/games/battle-blocks-arena.jpg", alt: "Battle Blocks-arena vol gekleurde blokken op een festival" }} ratio="3 / 2" />
       </div>
       <ContactForm games={games.map((g) => g.name)} />
     </section>
