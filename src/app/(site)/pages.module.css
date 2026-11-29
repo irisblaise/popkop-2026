@@ -88,11 +88,6 @@
   font-family: var(--font-display);
   font-size: 24px;
 }
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 24px;
-}
 @media (max-width: 480px) {
   .stats {
     grid-template-columns: minmax(0, 1fr);

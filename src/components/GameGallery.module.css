@@ -1,0 +1,49 @@
+.gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.main {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  overflow: hidden;
+  border: var(--line);
+  border-radius: var(--radius);
+}
+.thumbs {
+  display: grid;
+  gap: 16px;
+}
+@media (max-width: 640px) {
+  .thumbs {
+    gap: 8px;
+  }
+}
+.thumb {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+  border: var(--line);
+  border-radius: 8px;
+  background: var(--ink);
+  cursor: pointer;
+  outline: 3px solid transparent;
+  outline-offset: 3px;
+}
+.thumb img {
+  opacity: 0.7;
+  transition: opacity 0.15s ease;
+}
+.thumb:hover img,
+.thumb[aria-pressed="true"] img {
+  opacity: 1;
+}
+.thumb[aria-pressed="true"] {
+  outline-color: var(--yellow);
+}
+.thumb:focus-visible {
+  outline-color: var(--blue);
+}

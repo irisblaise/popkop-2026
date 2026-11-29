@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CtaBand } from "@/components/CtaBand";
 import { GameCard } from "@/components/GameCards";
-import { Photo } from "@/components/Photo";
+import { GameGallery } from "@/components/GameGallery";
 import { getGame, getGames } from "@/content";
 import styles from "../../pages.module.css";
 
@@ -43,7 +43,7 @@ export default async function GamePage({ params }: Props) {
             <span aria-hidden="true">/</span>
             <span aria-current="page">{game.name}</span>
           </nav>
-          <div className="split">
+          <GameGallery images={[game.hero, ...game.gallery]}>
             <div className="stack" style={{ gap: 24 }}>
               <span className={`chip chip--${game.accent}`}>{game.tags}</span>
               <h1 className={styles.gameTitle}>
@@ -62,8 +62,7 @@ export default async function GamePage({ params }: Props) {
                 <span>{game.price}</span>
               </div>
             </div>
-            <Photo img={game.hero} ratio="5 / 4" priority />
-          </div>
+          </GameGallery>
         </div>
       </section>
 
@@ -99,16 +98,6 @@ export default async function GamePage({ params }: Props) {
         </div>
       </section>
 
-      {game.gallery.length > 0 && (
-        <section className="wrap stack" style={{ gap: 28, paddingBottom: 64 }}>
-          <p className="eyebrow">Foto&apos;s</p>
-          <div className={styles.gallery}>
-            {game.gallery.map((img) => (
-              <Photo key={img.src} img={img} sizes="(max-width: 800px) 100vw, 25vw" />
-            ))}
-          </div>
-        </section>
-      )}
 
       <section className="wrap stack" style={{ gap: 28, paddingTop: 48, paddingBottom: 40 }}>
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-end", gap: 16 }}>
