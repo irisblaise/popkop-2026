@@ -65,7 +65,7 @@ export default function CustomGamesPage() {
         <h2 className="h-lg">Waarom een Custom Game?</h2>
         <div className="grid-auto" style={{ gap: 24 }}>
           {WHY.map((text, i) => (
-            <div key={text} className={`drop ${styles.tile}`} style={{ background: COLORS[i] }}>
+            <div key={text} className={`${styles.tile}`} style={{ background: COLORS[i] }}>
               <span aria-hidden="true" className={styles.tileNum}>
                 0{i + 1}
               </span>

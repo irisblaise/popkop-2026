@@ -154,10 +154,10 @@ p {
 }
 
 .card {
+  position: relative;
   background: var(--white);
   border: var(--line);
   border-radius: var(--radius);
-  box-shadow: var(--shadow);
   overflow: hidden;
 }
 
@@ -166,7 +166,6 @@ p {
   object-fit: cover;
   border: var(--line);
   border-radius: 10px;
-  box-shadow: var(--shadow);
 }
 
 .chip {
@@ -256,10 +255,37 @@ p {
   box-shadow: var(--shadow-sm);
 }
 
+/* ---------- Klikbare kaarten ----------
+   De link in de kaart krijgt een ::after over de hele kaart,
+   zo is de hele kaart klikbaar en blijft de HTML netjes. */
+.stretched::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.clickable:has(.stretched:focus-visible) {
+  outline: 3px solid var(--blue);
+  outline-offset: 4px;
+}
+.clickable .stretched:focus-visible {
+  outline: none;
+}
+
 /* ---------- Motion ---------- */
 @media (prefers-reduced-motion: no-preference) {
   .btn {
     transition: transform 0.14s ease, box-shadow 0.14s ease;
+  }
+  .clickable {
+    transition: translate 0.2s ease;
+  }
+  .clickable:hover {
+    translate: 0 -6px;
+  }
+  .clickable:hover .btn {
+    transform: translate(4px, 4px);
+    box-shadow: 0 0 0 transparent;
   }
   .btn:hover,
   .btn:active {
@@ -267,23 +293,4 @@ p {
     box-shadow: 0 0 0 transparent;
   }
 
-  @supports (animation-timeline: view()) {
-    .drop {
-      animation: drop linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 80%;
-    }
-    .drop:nth-child(2) {
-      animation-range: entry 10% cover 40%;
-    }
-    .drop:nth-child(3) {
-      animation-range: entry 20% cover 48%;
-    }
-    @keyframes drop {
-      0% { opacity: 0; transform: translateY(-110px) rotate(-3deg); }
-      65% { opacity: 1; transform: translateY(10px) rotate(0.6deg); }
-      82% { transform: translateY(-4px) rotate(0); }
-      100% { opacity: 1; transform: none; }
-    }
-  }
 }

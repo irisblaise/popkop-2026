@@ -8,13 +8,13 @@ const chipClass = (accent: Game["accent"]) => `chip chip--${accent}`;
 /** Kleine kaart: homepage-grid en "Combineer met". */
 export function GameCard({ game }: { game: Game }) {
   return (
-    <article className={`card drop ${styles.card}`}>
+    <article className={`card clickable ${styles.card}`}>
       <Photo img={game.cover} ratio="4 / 3" framed={false} className={styles.cardImg} sizes="(max-width: 800px) 100vw, 33vw" />
       <div className={styles.cardBody}>
         <span className={chipClass(game.accent)}>{game.tags.split("·")[0].trim()}</span>
         <h3 className={styles.cardTitle}>{game.name}</h3>
         <p className={styles.cardText}>{game.summary}</p>
-        <Link href={`/games/${game.slug}`} className={styles.more}>
+        <Link href={`/games/${game.slug}`} className={`stretched ${styles.more}`}>
           Meer informatie <span aria-hidden="true">→</span>
         </Link>
       </div>
@@ -25,13 +25,13 @@ export function GameCard({ game }: { game: Game }) {
 /** Grote uitgelichte kaart (Battle Blocks op de homepage). */
 export function GameFeature({ game }: { game: Game }) {
   return (
-    <article className={`drop ${styles.feature}`}>
+    <article className={`clickable ${styles.feature}`}>
       <Photo img={game.cover} ratio="auto" framed={false} className={styles.featureImg} sizes="(max-width: 800px) 100vw, 50vw" />
       <div className={styles.featureBody}>
         <span className={styles.featureTag}>{game.tags}</span>
         <h3 className="h-lg">{game.name}</h3>
         <p className="lead">{game.summary}</p>
-        <Link href={`/games/${game.slug}`} className="btn">
+        <Link href={`/games/${game.slug}`} className="btn stretched">
           Meer over {game.name}
         </Link>
       </div>
@@ -43,7 +43,7 @@ export function GameFeature({ game }: { game: Game }) {
 export function GameRow({ game, flip }: { game: Game; flip?: boolean }) {
   const chips = [game.stats[0], game.stats[2]].filter(Boolean);
   return (
-    <article className={`card drop ${styles.row} ${flip ? styles.flip : ""}`}>
+    <article className={`card clickable ${styles.row} ${flip ? styles.flip : ""}`}>
       <Photo img={game.cover} ratio="auto" framed={false} className={styles.rowImg} sizes="(max-width: 800px) 100vw, 50vw" />
       <div className={styles.rowBody}>
         <span className={chipClass(game.accent)}>{game.tags}</span>
@@ -57,7 +57,7 @@ export function GameRow({ game, flip }: { game: Game; flip?: boolean }) {
           ))}
         </div>
         <div className={styles.rowActions}>
-          <Link href={`/games/${game.slug}`} className="btn btn--yellow btn--sm">
+          <Link href={`/games/${game.slug}`} className="btn btn--yellow btn--sm stretched">
             Meer informatie
           </Link>
           <strong>{game.price}</strong>

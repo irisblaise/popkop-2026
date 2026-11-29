@@ -12,7 +12,7 @@ export function ContactForm({ games }: { games: string[] }) {
 
   if (state.status === "ok") {
     return (
-      <div className={`${styles.form} drop`} role="status">
+      <div className={`${styles.form}`} role="status">
         <h2 className={styles.title}>Bedankt!</h2>
         <p>{state.message}</p>
       </div>
@@ -20,7 +20,7 @@ export function ContactForm({ games }: { games: string[] }) {
   }
 
   return (
-    <form action={action} className={`${styles.form} drop`} noValidate aria-label="Contactformulier">
+    <form action={action} className={`${styles.form}`} noValidate aria-label="Contactformulier">
       <h2 className={styles.title}>Boekingsaanvraag</h2>
 
       <div className={styles.row}>

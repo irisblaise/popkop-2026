@@ -90,7 +90,7 @@ export default async function HomePage() {
 
       {/* QUOTE */}
       <section className="wrap" style={{ paddingBottom: 64 }}>
-        <div className={`drop ${styles.quoteCard}`}>
+        <div className={`${styles.quoteCard}`}>
           <QuoteText quote={settings.quotes.home} className={styles.quoteText} />
         </div>
       </section>

@@ -29,12 +29,12 @@
 
 /* Uitgelicht */
 .feature {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   background: var(--yellow);
   border: var(--line);
   border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-lg);
   overflow: hidden;
 }
 .featureImg {
@@ -67,7 +67,6 @@
 .row {
   display: flex;
   flex-wrap: wrap;
-  box-shadow: var(--shadow-lg);
   border-radius: var(--radius-lg);
 }
 .flip {

@@ -33,13 +33,13 @@ export default async function GamesPage() {
           <GameRow key={game.slug} game={game} flip={i % 2 === 1} />
         ))}
 
-        <article className={`drop ${rowStyles.row}`} style={{ background: "var(--skin)", border: "3px dashed var(--ink)", boxShadow: "none" }}>
+        <article className={`clickable ${rowStyles.row}`} style={{ position: "relative", background: "var(--skin)", border: "3px dashed var(--ink)" }}>
           <Photo img={{ src: "/images/over/prototype.jpg", alt: "Prototype van een nieuwe game" }} ratio="auto" framed={false} className={rowStyles.rowImg} sizes="(max-width: 800px) 100vw, 40vw" />
           <div className={rowStyles.rowBody} style={{ borderLeft: 0 }}>
             <span className="chip">Custom &amp; nieuw</span>
             <h2 className={rowStyles.rowTitle}>Iets eigens?</h2>
             <p>POPKOP is constant bezig met het maken, ontwerpen en testen van nieuwe games en prototypes. Interesse in een custom game met branding en/of logo?</p>
-            <Link href="/custom-games" className="btn">
+            <Link href="/custom-games" className="btn stretched">
               Bekijk custom games
             </Link>
           </div>
@@ -48,13 +48,13 @@ export default async function GamesPage() {
 
       <section className="band" style={{ background: "var(--blue)", marginTop: 96 }}>
         <div className={`wrap section ${styles.proof}`}>
-          <div className={`drop ${styles.counter}`}>
+          <div className={`${styles.counter}`}>
             <span style={{ fontWeight: 700 }}>Meer dan</span>
             <span className={styles.counterNum}>{settings.playersCount}</span>
             <span style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 24 }}>spelers!</span>
           </div>
           {testimonials.map((t) => (
-            <figure key={t.name + t.quote} className={`drop ${styles.testimonial}`}>
+            <figure key={t.name + t.quote} className={`${styles.testimonial}`}>
               <blockquote>“{t.quote}”</blockquote>
               <figcaption>
                 <strong>{t.name}</strong> — {t.organisation}

@@ -2,7 +2,6 @@
   background: var(--yellow);
   border: var(--line);
   border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-lg);
   padding: clamp(28px, 5vw, 64px);
   display: flex;
   flex-wrap: wrap;

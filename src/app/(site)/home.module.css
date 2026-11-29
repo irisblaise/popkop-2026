@@ -107,7 +107,6 @@
   border: var(--line);
   border-radius: 8px;
   padding: 8px 8px 10px;
-  box-shadow: var(--shadow);
 }
 .polaroid > div {
   border-radius: 6px;
@@ -212,15 +211,18 @@
 }
 
 .quoteCard {
-  background: var(--blue);
-  border: var(--line);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-lg);
-  padding: clamp(32px, 6vw, 80px);
+  max-width: 860px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 8px 0;
 }
 .quoteText {
-  font-size: clamp(28px, 3.8vw, 52px);
-  max-width: 1000px;
+  font-size: clamp(22px, 2.4vw, 30px);
+  align-items: center;
+  gap: 12px;
+}
+.quoteText figcaption {
+  font-size: 16px;
 }
 
 .duo {
@@ -245,7 +247,6 @@
   background: var(--paper);
   border: var(--line);
   border-radius: 200px 200px 12px 12px;
-  box-shadow: var(--shadow-lg);
   max-width: 300px;
 }
 .archImg img {

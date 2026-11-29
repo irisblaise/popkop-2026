@@ -2,7 +2,6 @@
   background: var(--white);
   border: var(--line);
   border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-lg);
   padding: clamp(24px, 4vw, 44px);
   display: flex;
   flex-direction: column;
