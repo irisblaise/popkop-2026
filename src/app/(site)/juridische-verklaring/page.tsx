@@ -10,7 +10,7 @@ export default async function LegalPage() {
     <section className="wrap stack" style={{ gap: 40, maxWidth: 960, paddingTop: 80, paddingBottom: 96 }}>
       <div className="stack" style={{ gap: 16 }}>
         <p className="eyebrow">Juridisch</p>
-        <h1 className="h-lg">Juridische verklaring</h1>
+        <h1 className="h-page">Juridische verklaring</h1>
       </div>
       <dl className={styles.legal}>
         {legal.rows.map((row) => (

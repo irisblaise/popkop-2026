@@ -23,7 +23,7 @@ export default function CustomGamesPage() {
       <section className="wrap split" style={{ paddingTop: 80, paddingBottom: 72 }}>
         <div className="stack" style={{ gap: 22 }}>
           <p className="eyebrow">Custom &amp; nieuw</p>
-          <h1 className="h-xl" style={{ fontSize: "clamp(44px, 6.4vw, 92px)" }}>
+          <h1 className="h-xl" style={{ fontSize: "clamp(38px, 5.4vw, 78px)" }}>
             Een spel op maat voor jouw evenement.
           </h1>
           <p className="lead">

@@ -30,7 +30,7 @@ export default function OverPage() {
         </div>
         <div className="stack" style={{ flexGrow: 2 }}>
           <p className="eyebrow">Over POPKOP</p>
-          <h1 className="h-lg">Van zelfverzonnen spelletjes tot POPKOP.</h1>
+          <h1 className="h-page">Van zelfverzonnen spelletjes tot POPKOP.</h1>
           <p className="lead">Spelen heeft Roderick van Dijken altijd gefascineerd. Al sinds zijn jeugd verzon hij zijn eigen spellen, van eenvoudige bordspellen tot creatieve prototypes.</p>
           <p className="lead">
             Tijdens zijn studie Product Design aan de kunstacademie ArtEZ ontdekte hij hoe je met vormgeving en spelbeleving mensen kunt <strong>verrassen, activeren en samenbrengen</strong>. Wat begon als een persoonlijke hobby groeide langzaam uit tot POPKOP.

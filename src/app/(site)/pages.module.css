@@ -27,7 +27,7 @@
   gap: 40px;
 }
 .gameTitle {
-  font-size: clamp(52px, 6.6vw, 96px);
+  font-size: clamp(44px, 5.6vw, 82px);
   line-height: 0.98;
 }
 .gameTagline {

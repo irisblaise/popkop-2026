@@ -14,7 +14,7 @@
   gap: 28px;
 }
 .heroTitle {
-  font-size: clamp(46px, 6.6vw, 96px);
+  font-size: clamp(40px, 5.6vw, 82px);
   line-height: 1.08;
   letter-spacing: -0.03em;
 }
